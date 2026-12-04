@@ -243,6 +243,40 @@ document.addEventListener("DOMContentLoaded", function () {
     // Search collections while typing.
     search.addEventListener("input", renderProjects);
 
+        // Filter collections by category.
+    document.querySelectorAll("[data-filter]").forEach(
+      function (button) {
+
+        button.addEventListener("click", function () {
+
+          activeFilter = button.dataset.filter;
+
+          document.querySelectorAll("[data-filter]").forEach(
+            function (item) {
+
+              const active = item === button;
+
+              item.classList.toggle("active", active);
+
+              item.setAttribute(
+                "aria-pressed",
+                String(active)
+              );
+
+            }
+          );
+
+          renderProjects();
+
+        });
+
+      }
+    );
+
+    renderProjects();
+
+  }
+
 
         
 
