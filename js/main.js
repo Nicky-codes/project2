@@ -20,4 +20,30 @@ document.addEventListener("DOMContentLoaded", function () {
   const currentLink = document.querySelector(
     '[data-nav="' + pageName + '"]'
   );
-  
+
+    if (currentLink) {
+    currentLink.setAttribute("aria-current", "page");
+  }
+
+
+  // MOBILE NAVIGATION MENU
+  const menuButton = document.getElementById("menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+
+  if (menuButton && menu) {
+
+    menuButton.addEventListener("click", function () {
+
+      const isOpen = menu.classList.toggle("open");
+
+      menuButton.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+      );
+
+      menuButton.textContent = isOpen ? "Close" : "Menu";
+
+    });
+
+  }
+
