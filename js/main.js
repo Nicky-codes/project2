@@ -124,3 +124,68 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
+       // Create the portfolio cards from data.js.
+    function renderProjects() {
+
+      const term = search.value.trim().toLowerCase();
+
+      const visible = projects.filter(function (project) {
+
+        const matchesFilter =
+          activeFilter === "all" ||
+          project.category === activeFilter;
+
+        const matchesText =
+          (
+            project.title +
+            " " +
+            project.description +
+            " " +
+            project.category
+          ).toLowerCase().includes(term);
+
+        return matchesFilter && matchesText;
+
+      });
+
+      grid.innerHTML = "";
+
+
+      visible.forEach(function (project) {
+
+        const card = document.createElement("article");
+        card.className = "project-card";
+
+        const image = document.createElement("img");
+        image.src = project.image;
+        image.alt = project.title;
+
+        const body = document.createElement("div");
+        body.className = "project-card-body";
+
+        const heading = document.createElement("h3");
+        heading.textContent = project.title;
+
+        const description = document.createElement("p");
+        description.textContent = project.description;
+
+        const link = document.createElement("a");
+        link.className = "display-button";
+        link.href = "detail.html";
+        link.textContent = "View Collection";
+
+        const save = document.createElement("button");
+        save.className = "save-button";
+        save.type = "button";
+
+        save.textContent =
+          savedIds.includes(project.id)
+            ? "Saved ✓"
+            : "Save collection";
+
+        save.setAttribute(
+          "aria-pressed",
+          String(savedIds.includes(project.id))
+        );
+
+
