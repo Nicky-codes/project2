@@ -85,7 +85,7 @@ select:focus-visible {
 
 .nav-links a:hover,
 .display-button:hover {
-  background: var(--dark-brown);
+  background: var(--brown-dark);
   color: white;
 }
 
@@ -98,4 +98,19 @@ select:focus-visible {
   border: 1px solid var(--brown);
   background: transparent;
   border-radius: 5px;
+}
+
+/* 4. MAIN PAGE LAYOUT */
+.page-shell {
+  max-width: 1280px;
+  margin: auto;
+  background: var(--light-pink);
+}
+
+/* Custom CSS Grid layout */
+.home-intro,
+.detail-layout,
+.contact-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
 }
