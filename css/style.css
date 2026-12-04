@@ -1,1 +1,15 @@
+:root {
+    --rose:#d2b2b1;
+    --rose-light: #f2d0d0;
+    --pink: #e9b9d9;
+    --pink-light: #f8dddd;
+    --mauve: #a77f80;
+    --brown: #683e3d;
+    --brown-dark: #4b2e2e;
+    --page: #e9e4e3;
+    --ink: #171313;
+    --white: #fff8f7;
 
+    --bs-primary: #683e3d;
+    --bs-primary-rgb: 104, 62, 61;
+}
