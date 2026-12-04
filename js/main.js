@@ -188,4 +188,49 @@ document.addEventListener("DOMContentLoaded", function () {
           String(savedIds.includes(project.id))
         );
 
+        
+        // Save or remove a collection.
+        save.addEventListener("click", function () {
+
+          if (savedIds.includes(project.id)) {
+
+            savedIds = savedIds.filter(function (id) {
+              return id !== project.id;
+            });
+
+          } else {
+
+            savedIds.push(project.id);
+
+          }
+
+          localStorage.setItem(
+            "sweetMomentsSaved",
+            JSON.stringify(savedIds)
+          );
+
+          renderProjects();
+          updateSavedCount();
+
+        });
+
+
+        body.append(
+          heading,
+          description,
+          link,
+          save
+        );
+
+        card.append(image, body);
+
+        grid.append(card);
+
+      });
+
+
+
+        
+
+
 
