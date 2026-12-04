@@ -302,6 +302,122 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
+   // CONTACT PAGE CHARACTER COUNTER
+  const message = document.getElementById("message");
+  const characterCount = document.getElementById("character-count");
+
+  if (message && characterCount) {
+
+    message.addEventListener("input", function () {
+
+      characterCount.textContent = message.value.length;
+
+    });
+
+  }
+
+
+  // CONTACT FORM VALIDATION
+  const form = document.getElementById("contact-form");
+
+  if (form) {
+
+    form.addEventListener("submit", function (event) {
+
+      event.preventDefault();
+
+      const fields = [
+        "first-name",
+        "last-name",
+        "email",
+        "topic",
+        "message"
+      ];
+
+      let valid = true;
+
+
+      // Check each required field.
+      fields.forEach(function (id) {
+
+        const field = document.getElementById(id);
+        const error = document.getElementById(id + "-error");
+
+        let messageText = "";
+
+        if (!field.value.trim()) {
+
+          messageText = "This field is required.";
+
+        } else if (
+          id === "email" &&
+          !field.checkValidity()
+        ) {
+
+          messageText = "Enter a valid email address.";
+
+        }
+
+        field.setAttribute(
+          "aria-invalid",
+          String(Boolean(messageText))
+        );
+
+        error.textContent = messageText;
+
+        if (messageText) {
+          valid = false;
+        }
+
+      });
+
+
+      // Check the consent checkbox.
+      const consent = document.getElementById("consent");
+      const consentError = document.getElementById("consent-error");
+
+      consentError.textContent =
+        consent.checked ? "" : "Please check the consent box.";
+
+      if (!consent.checked) {
+        valid = false;
+      }
+
+
+      // Display the form result.
+      const status = document.getElementById("form-status");
+
+      if (valid) {
+
+        status.textContent =
+          "Thank you! Your form has been checked. " +
+          "This class project does not send messages to a server.";
+
+        form.reset();
+
+        characterCount.textContent = "0";
+
+      } else {
+
+        status.textContent =
+          "Please review the highlighted fields and try again.";
+
+        const firstInvalid =
+          form.querySelector('[aria-invalid="true"]') ||
+          (!consent.checked ? consent : null);
+
+        if (firstInvalid) {
+          firstInvalid.focus();
+        }
+
+      }
+
+    });
+
+  }
+
+});
+
         
 
 
