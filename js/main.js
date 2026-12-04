@@ -47,3 +47,54 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
+   // DARK AND LIGHT MODE
+  const themeButton = document.getElementById("theme-toggle");
+
+  function applyTheme(theme) {
+
+    document.body.dataset.theme = theme;
+
+    document.documentElement.setAttribute(
+      "data-bs-theme",
+      theme
+    );
+
+    if (themeButton) {
+
+      themeButton.textContent =
+        theme === "dark" ? "Light mode" : "Dark mode";
+
+      themeButton.setAttribute(
+        "aria-pressed",
+        String(theme === "dark")
+      );
+
+    }
+
+  }
+
+  if (themeButton) {
+
+    const savedTheme =
+      localStorage.getItem("sweetMomentsTheme") || "light";
+
+    applyTheme(savedTheme);
+
+    themeButton.addEventListener("click", function () {
+
+      const nextTheme =
+        document.body.dataset.theme === "dark"
+          ? "light"
+          : "dark";
+
+      applyTheme(nextTheme);
+
+      localStorage.setItem(
+        "sweetMomentsTheme",
+        nextTheme
+      );
+
+    });
+
+  }
+
