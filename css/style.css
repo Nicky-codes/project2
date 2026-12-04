@@ -302,3 +302,50 @@ select:focus-visible {
   text-align: center;
   margin: 0 0 10px;
 }
+
+/* Three-column cake gallery */
+.detail-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 10px 0 20px;
+}
+
+.detail-gallery img {
+  width: 100%;
+  aspect-ratio: 1.2;
+  object-fit: cover;
+}
+
+.results-panel {
+  background: var(--light-pink);
+  padding: 10px;
+}
+
+.results-panel p {
+  background: var(--mauve);
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+.read-more-panel,
+.faq-panel {
+  background: #f8dddd;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.faq-item {
+  padding: 10px;
+  border-top: 1px solid var(--mauve);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.project-sidebar .social-box {
+  margin-top: 70px;
+}
