@@ -271,3 +271,34 @@ select:focus-visible {
   background: var(--pink);
   padding: 15px;
 }
+
+/* 7. DETAIL PAGE */
+.detail-title {
+  background: var(--light-pink);
+  padding: 25px;
+  color: var(--dark-brown);
+}
+
+.detail-title h1 {
+  font-size: 2.8rem;
+}
+
+.detail-lead {
+  background: var(--pink);
+  padding: 25px;
+  font: 2rem Georgia, serif;
+}
+
+.gallery-panel {
+  background: var(--brown);
+  border: 10px solid var(--brown);
+  padding: 10px;
+}
+
+.gallery-panel > h2,
+.results-panel h2 {
+  background: var(--rose);
+  padding: 12px;
+  text-align: center;
+  margin: 0 0 10px;
+}
