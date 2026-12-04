@@ -114,3 +114,22 @@ select:focus-visible {
   display: grid;
   grid-template-columns: 2fr 1fr;
 }
+
+/* Supports the column classes in HTML */
+.home-intro > *,
+.detail-layout > *,
+.contact-layout > * {
+  width: auto;
+}
+
+/* 5. HOMEPAGE INTRODUCTION */
+.intro-copy {
+  padding: 30px;
+}
+
+.intro-copy h1 {
+  background: var(--pink);
+  color: var(--brown);
+  padding: 25px;
+  font-size: 2.5rem;
+}
