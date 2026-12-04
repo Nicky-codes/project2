@@ -277,6 +277,30 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
+    // DETAIL PAGE READ-MORE BUTTON
+  const readMoreButton = document.getElementById("read-more");
+  const moreCopy = document.getElementById("more-copy");
+
+  if (readMoreButton && moreCopy) {
+
+    readMoreButton.addEventListener("click", function () {
+
+      const expanded =
+        readMoreButton.getAttribute("aria-expanded") === "true";
+
+      moreCopy.hidden = expanded;
+
+      readMoreButton.setAttribute(
+        "aria-expanded",
+        String(!expanded)
+      );
+
+      readMoreButton.textContent =
+        expanded ? "Read more" : "Read less";
+
+    });
+
+  }
 
         
 
