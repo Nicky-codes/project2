@@ -133,3 +133,39 @@ select:focus-visible {
   padding: 25px;
   font-size: 2.5rem;
 }
+
+.tagline {
+  background: var(--rose);
+  padding: 10px 20px;
+  font-size: 1.7rem;
+  font-style: italic;
+}
+
+.intro-note {
+  background: var(--rose-light);
+  color: var(--ink);
+  padding: 10px 20px;
+  font-size: 1.4rem;
+}
+
+.about-panel,
+.project-sidebar,
+.contact-aside {
+  background: var(--mauve);
+  padding: 20px;
+}
+
+.about-panel h2,
+.project-sidebar h2,
+.contact-aside h2 {
+  color: var(--pink);
+  font-size: 2rem;
+}
+
+.about-panel p,
+.project-sidebar ul,
+.contact-aside p {
+  background: var(--rose);
+  padding: 12px;
+  font-size: 1.2rem;
+}
