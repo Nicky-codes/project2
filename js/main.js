@@ -98,3 +98,29 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
+   // HOMEPAGE SEARCH, FILTERS AND SAVED COLLECTIONS
+  const grid = document.getElementById("project-grid");
+
+  if (grid && typeof projects !== "undefined") {
+
+    const search = document.getElementById("search-input");
+    const count = document.getElementById("result-count");
+    const noResults = document.getElementById("no-results");
+    const savedCount = document.getElementById("saved-count");
+
+    let activeFilter = "all";
+
+    let savedIds = JSON.parse(
+      localStorage.getItem("sweetMomentsSaved") || "[]"
+    );
+
+
+    // Update the number of saved collections.
+    function updateSavedCount() {
+
+      if (savedCount) {
+        savedCount.textContent = savedIds.length;
+      }
+
+    }
+
