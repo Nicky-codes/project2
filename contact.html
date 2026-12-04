@@ -98,6 +98,46 @@
             <small class="field-error" id="email-error"></small>
           </div>
 
+          <div class="form-field full-field">
+            <label for="topic">What would you like to discuss?</label>
+
+            <select
+              class="form-select"
+              id="topic"
+              name="topic"
+              required>
+
+              <option value="">Choose a topic</option>
+              <option>Birthday photography</option>
+              <option>Wedding photography</option>
+              <option>Other event</option>
+              <option>General question</option>
+
+            </select>
+
+            <small class="field-error" id="topic-error"></small>
+          </div>
+
+          <div class="form-field full-field">
+            <label for="message">Message</label>
+
+            <textarea
+              class="form-control"
+              id="message"
+              name="message"
+              rows="6"
+              maxlength="500"
+              required></textarea>
+
+            <p class="character-count">
+              <span id="character-count">0</span>/500 characters
+            </p>
+
+            <small class="field-error" id="message-error"></small>
+          </div>
+
+        </div>
+
 
 
 
