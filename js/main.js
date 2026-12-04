@@ -228,6 +228,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
       });
 
+      // Update result count and no-results message.
+      count.textContent =
+        "Showing " + visible.length +
+        " of " + projects.length + " collections";
+
+      noResults.hidden = visible.length !== 0;
+
+      updateSavedCount();
+
+    }
+
+
+    // Search collections while typing.
+    search.addEventListener("input", renderProjects);
 
 
         
