@@ -407,3 +407,34 @@ select:focus-visible {
 .form-status {
   font-weight: bold;
 }
+
+/* 9. FOOTER */
+.site-footer {
+  background: var(--rose);
+  min-height: 90px;
+  padding: 20px 3%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.footer-links a {
+  color: black;
+  text-decoration: none;
+}
+
+/* 10. DARK MODE */
+body[data-theme="dark"] {
+  --background: #211b1b;
+  --text: white;
+  --rose: #513c3d;
+  --light-pink: #604748;
+  --pink: #714e68;
+  --mauve: #654d4e;
+  --brown: #2d2020;
+}
