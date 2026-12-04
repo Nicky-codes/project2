@@ -85,6 +85,62 @@
 
   </section>
 
+  <!-- Portfolio collection -->
+  <section class="portfolio-section">
+
+    <div class="section-toolbar">
+      <h2>Explore the Collection</h2>
+
+      <label class="visually-hidden" for="search-input">
+        Search collections
+      </label>
+
+      <input
+        id="search-input"
+        class="search-input form-control"
+        type="search"
+        placeholder="Search collections">
+    </div>
+
+    <!-- Category filters -->
+    <div class="filter-row">
+      <button class="filter-button active"
+        type="button" data-filter="all"
+        aria-pressed="true">All</button>
+
+      <button class="filter-button"
+        type="button" data-filter="birthday"
+        aria-pressed="false">Birthday</button>
+
+      <button class="filter-button"
+        type="button" data-filter="celebration"
+        aria-pressed="false">Celebration</button>
+
+      <button class="filter-button"
+        type="button" data-filter="wedding"
+        aria-pressed="false">Wedding</button>
+    </div>
+
+    <p id="result-count" class="result-count" aria-live="polite">
+      Showing collections
+    </p>
+
+    <!-- JavaScript inserts the cards here -->
+    <div id="project-grid" class="project-grid"></div>
+
+    <p id="no-results" class="no-results" hidden>
+      No collections match your search. Try another keyword.
+    </p>
+
+    <p class="saved-summary">
+      Saved collections:
+      <span id="saved-count" aria-live="polite">0</span>
+    </p>
+
+  </section>
+
+</main>
+
 
 
 </body>
