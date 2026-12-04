@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
     year.textContent = new Date().getFullYear();
   }
 
+
   // Highlight the current page in the navigation.
   const pageName =
     location.pathname.endsWith("detail.html")
@@ -21,7 +22,7 @@ document.addEventListener("DOMContentLoaded", function () {
     '[data-nav="' + pageName + '"]'
   );
 
-    if (currentLink) {
+  if (currentLink) {
     currentLink.setAttribute("aria-current", "page");
   }
 
@@ -47,7 +48,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-   // DARK AND LIGHT MODE
+
+  // DARK AND LIGHT MODE
   const themeButton = document.getElementById("theme-toggle");
 
   function applyTheme(theme) {
@@ -98,7 +100,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-   // HOMEPAGE SEARCH, FILTERS AND SAVED COLLECTIONS
+
+  // HOMEPAGE SEARCH, FILTERS AND SAVED COLLECTIONS
   const grid = document.getElementById("project-grid");
 
   if (grid && typeof projects !== "undefined") {
@@ -124,7 +127,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-       // Create the portfolio cards from data.js.
+
+    // Create the portfolio cards from data.js.
     function renderProjects() {
 
       const term = search.value.trim().toLowerCase();
@@ -188,7 +192,7 @@ document.addEventListener("DOMContentLoaded", function () {
           String(savedIds.includes(project.id))
         );
 
-        
+
         // Save or remove a collection.
         save.addEventListener("click", function () {
 
@@ -228,6 +232,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       });
 
+
       // Update result count and no-results message.
       count.textContent =
         "Showing " + visible.length +
@@ -243,7 +248,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // Search collections while typing.
     search.addEventListener("input", renderProjects);
 
-        // Filter collections by category.
+
+    // Filter collections by category.
     document.querySelectorAll("[data-filter]").forEach(
       function (button) {
 
@@ -277,7 +283,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-    // DETAIL PAGE READ-MORE BUTTON
+
+  // DETAIL PAGE READ-MORE BUTTON
   const readMoreButton = document.getElementById("read-more");
   const moreCopy = document.getElementById("more-copy");
 
@@ -302,7 +309,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-   // CONTACT PAGE CHARACTER COUNTER
+
+  // CONTACT PAGE CHARACTER COUNTER
   const message = document.getElementById("message");
   const characterCount = document.getElementById("character-count");
 
@@ -417,8 +425,5 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
 });
-
-        
-
 
 
