@@ -124,14 +124,17 @@ select:focus-visible {
 
 /* 5. HOMEPAGE INTRODUCTION */
 .intro-copy {
-  padding: 30px;
+  padding: 40px;
+  background: #ecd2d3;
 }
 
 .intro-copy h1 {
-  background: var(--pink);
-  color: var(--brown);
-  padding: 25px;
-  font-size: 2.5rem;
+ background: #d8afd2;   
+    color: #6b4346;        
+    padding: 28px 32px;
+    font-size: 3rem;
+    font-weight: normal;
+    margin: 0 0 25px 0;
 }
 
 .tagline {
@@ -262,6 +265,11 @@ select:focus-visible {
   font-size: 1.4rem;
 }
 
+.project-card h3,
+.project-card p {
+  color: white;
+}
+
 .result-count,
 .saved-summary {
   color: white;
@@ -273,20 +281,27 @@ select:focus-visible {
 }
 
 /* 7. DETAIL PAGE */
+
+
+
 .detail-title {
-  background: var(--light-pink);
-  padding: 25px;
-  color: var(--dark-brown);
+    background: #e6c8c8;
+    padding: 40px;
+    margin-bottom: 0;
 }
 
 .detail-title h1 {
-  font-size: 2.8rem;
+    font-size: 2.8rem;
+    color: #5d4248;
+    margin: 0;
 }
+
 
 .detail-lead {
   background: var(--pink);
-  padding: 25px;
+  padding: 40px;
   font: 2rem Georgia, serif;
+  margin-top: 0;
 }
 
 .gallery-panel {
@@ -334,16 +349,19 @@ select:focus-visible {
   background: var(--light-pink);
   padding: 15px;
   margin-top: 15px;
+  color: white;
 }
 
 .faq-item {
   padding: 10px;
   border-top: 1px solid var(--mauve);
+  color:white;
 }
 
 .faq-item summary {
   cursor: pointer;
   font-weight: bold;
+  color: white;
 }
 
 .project-sidebar .social-box {
