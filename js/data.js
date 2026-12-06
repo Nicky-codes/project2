@@ -7,6 +7,7 @@ const projects = [
     title: "Gender Reveal Cakes",
     category: "celebration",
     image: "images/gender-reveal-cake.png",
+    alt: "Gender reveal cake with blue and pink decorations.",
     description: "Colourful blue and pink cakes for memorable celebrations."
   },
 
@@ -15,6 +16,7 @@ const projects = [
     title: " Simple Birthday Cakes",
     category: "birthday",
     image: "images/birthday-cake-home.png",
+    alt: "Simple birthday cake with gold accents.",
     description: "Simple decorations that make birthday cakes special."
   },
 
@@ -24,6 +26,7 @@ const projects = [
     title: "Wedding Cakes",
     category: "wedding",
     image: "images/wedding-cake.png",
+    alt: "Elegant wedding cake with tiered design.",
     description: "Elegant cake photography for special days."
   },
 
@@ -32,6 +35,7 @@ const projects = [
     title: "Unique themes Birthday Cakes",
     category: "birthday",
     image: "images/birthday-collection-1.png",
+    alt: "Birthday cake with a unique theme.",
     description: "Cakes made with unique themes tailored to their special day."
   },
 
@@ -40,6 +44,7 @@ const projects = [
     title: "Custom Decorated Birthday Cakes",
     category: "birthday",
     image: "images/birthday-collection-2.png",
+    alt: "Custom decorated birthday cake.",
     description: "Cakes made with the client's preferences in mind."
   },
 
@@ -48,6 +53,7 @@ const projects = [
     title: "Floral Celebration Cake",
     category: "celebration",
     image: "images/birthday-collection-3.png",
+    alt: "Floral celebration cake.",
     description: "Floral details for a celebration cake."
   },
 
@@ -56,6 +62,7 @@ const projects = [
     title: "Classic Wedding Style",
     category: "wedding",
     image: "images/simplewedcake.jpg",
+    alt: "Classic wedding cake.",
     description: "Classic wedding cake styling."
   },
 
@@ -64,6 +71,7 @@ const projects = [
     title: "Celebration Highlights",
     category: "celebration",
     image: "images/gradcake.jpg",
+    alt: "Celebration graduation cake.",
     description: "A collection of cakes for different celebrations."
   }
 
