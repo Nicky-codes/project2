@@ -29,10 +29,10 @@ const projects = [
 
    {
     id: 4,
-    title: "Unique flavours Birthday Cakes",
+    title: "Unique themes Birthday Cakes",
     category: "birthday",
     image: "images/birthday-collection-1.png",
-    description: "Cakes made with unique flavours tailored to their special day."
+    description: "Cakes made with unique themes tailored to their special day."
   },
 
   {
@@ -40,7 +40,7 @@ const projects = [
     title: "Custom Decorated Birthday Cakes",
     category: "birthday",
     image: "images/birthday-collection-2.png",
-    description: "Cakes specifically made with the client's preferences in mind."
+    description: "Cakes made with the client's preferences in mind."
   },
 
   {
