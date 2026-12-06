@@ -1,4 +1,4 @@
-// Portfolio data: add or update collections in this file.
+// Portfolio data.
 
 const projects = [
 
@@ -12,10 +12,10 @@ const projects = [
 
   {
     id: 2,
-    title: "Birthday Cakes",
+    title: " Simple Birthday Cakes",
     category: "birthday",
     image: "images/birthday-cake-home.png",
-    description: "Sweet gold details from birthday celebrations."
+    description: "Simple decorations that make birthday cakes special."
   },
 
 
@@ -29,18 +29,18 @@ const projects = [
 
    {
     id: 4,
-    title: "Pink Birthday Collection",
+    title: "Unique flavours Birthday Cakes",
     category: "birthday",
     image: "images/birthday-collection-1.png",
-    description: "A soft pink birthday cake collection."
+    description: "Cakes made with unique flavours tailored to their special day."
   },
 
   {
     id: 5,
-    title: "Gold Sprinkles Birthday Cake",
+    title: "Custom Decorated Birthday Cakes",
     category: "birthday",
     image: "images/birthday-collection-2.png",
-    description: "A close look at decorative cake details."
+    description: "Cakes specifically made with the client's preferences in mind."
   },
 
   {
@@ -55,16 +55,16 @@ const projects = [
     id: 7,
     title: "Classic Wedding Style",
     category: "wedding",
-    image: "images/wedding-cake.png",
-    description: "Classic white cake styling."
+    image: "images/simplewedcake.jpg",
+    description: "Classic wedding cake styling."
   },
 
   {
     id: 8,
     title: "Celebration Highlights",
     category: "celebration",
-    image: "images/gender-reveal-cake.png",
-    description: "A collection of colourful pink and white event details."
+    image: "images/gradcake.jpg",
+    description: "A collection of cakes for different celebrations."
   }
 
 ];
