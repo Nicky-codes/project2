@@ -118,7 +118,7 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 
-    // Update the number of saved collections.
+    // Updates the number of saved collections chosen.
     function updateSavedCount() {
 
       if (savedCount) {
@@ -128,7 +128,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // Create the portfolio cards from data.js.
+    // Creates the portfolio cards from data.js.
     function renderProjects() {
 
       const term = search.value.trim().toLowerCase();
@@ -345,7 +345,7 @@ document.addEventListener("DOMContentLoaded", function () {
       let valid = true;
 
 
-      // Check each required field.
+      // Checks each required field.
       fields.forEach(function (id) {
 
         const field = document.getElementById(id);
